@@ -77,3 +77,4 @@ Some policies are intentionally simplified: SJF and Priority are non-preemptive;
 
 ## Resume guidance
 Use the resume bullets in `docs/INTERVIEW_PREP.md` only after installing dependencies, running the app, checking each module, and passing the test suite. Do not describe MiniOS as a kernel or claim hardware-level memory management.
+[MiniOS – Operating System Simulator](https://github.com/2BhumikaWalad/MiniOS)
